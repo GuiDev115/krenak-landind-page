@@ -1,0 +1,71 @@
+.referencias {
+  min-height: 100vh;
+}
+
+.reference-item {
+  background: linear-gradient(135deg, #ffffff 0%, #f1f8f4 100%);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #2c5f2d;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.reference-item::before {
+  content: '📚';
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 1.5rem;
+  opacity: 0.15;
+}
+
+.reference-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 8px rgba(76, 175, 80, 0.2);
+}
+
+.reference-item h3 {
+  color: #2c5f2d;
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.reference-text {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #333;
+  text-align: left !important;
+}
+
+.reference-text em {
+  font-style: italic;
+}
+
+.reference-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #666;
+  font-style: italic;
+  text-align: left !important;
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .reference-item {
+    padding: 1rem;
+  }
+  
+  .reference-item h3 {
+    font-size: 1.1rem;
+  }
+  
+  .reference-text {
+    font-size: 1rem;
+  }
+}

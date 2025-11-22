@@ -1,0 +1,31 @@
+.footer {
+  background: linear-gradient(135deg, #2c5f2d 0%, #4a7c4e 100%);
+  color: white;
+  padding: 2rem;
+  text-align: center;
+  margin-top: 4rem;
+  border-top: 3px solid rgba(139, 195, 74, 0.3);
+  position: relative;
+}
+
+.footer::before {
+  content: '🌺 🌿 🌺';
+  position: absolute;
+  top: -1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.5rem;
+  background: linear-gradient(135deg, #2c5f2d 0%, #4a7c4e 100%);
+  padding: 0.5rem 2rem;
+  border-radius: 20px;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-content p {
+  margin: 0.5rem 0;
+  font-size: 0.95rem;
+}

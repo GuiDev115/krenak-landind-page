@@ -1,0 +1,116 @@
+.territorio {
+  min-height: 100vh;
+}
+
+.info-box, .quote-box {
+  background: linear-gradient(135deg, #ffffff 0%, #f1f8f4 100%);
+  padding: 2rem;
+  border-radius: 10px;
+  margin-top: 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 2px solid rgba(76, 175, 80, 0.2);
+  position: relative;
+}
+
+.info-box::before {
+  content: '🌿';
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 2rem;
+  opacity: 0.1;
+}
+
+.info-box h3 {
+  color: #2c5f2d;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.info-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.info-box li {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 1.1rem;
+}
+
+.info-box li:last-child {
+  border-bottom: none;
+}
+
+.quote-box {
+  background: linear-gradient(135deg, #e8f5e9 0%, #f1f8f4 100%);
+  border-left: 4px solid #2c5f2d;
+  font-style: italic;
+}
+
+.quote-box::before {
+  content: '💧';
+  position: absolute;
+  top: 10px;
+  left: 15px;
+  font-size: 2.5rem;
+  opacity: 0.2;
+}
+
+.quote-box p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.quote-box cite {
+  display: block;
+  text-align: right;
+  color: #2c5f2d;
+  font-weight: bold;
+}
+
+.environment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.env-item {
+  background: linear-gradient(135deg, #ffffff 0%, #f1f8f4 100%);
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px solid rgba(76, 175, 80, 0.1);
+}
+
+.env-item:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 6px 15px rgba(76, 175, 80, 0.2);
+  border-color: rgba(76, 175, 80, 0.3);
+}
+
+.env-item h3 {
+  color: #2c5f2d;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.env-item p {
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.threat-list, .fight-list {
+  margin-top: 1.5rem;
+  padding-left: 2rem;
+}
+
+.threat-list li, .fight-list li {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
